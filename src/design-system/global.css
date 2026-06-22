@@ -1,0 +1,268 @@
+/* ==========================================================================
+   Xintra Design System — Global Reset & Base Styles
+   ========================================================================== */
+
+/* ---- Fonts (loaded via npm @fontsource/poppins) ---- */
+@import '@fontsource/poppins/300.css';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+
+/* ---- Design tokens ---- */
+@import './tokens/index.css';
+
+/* ---- Product architecture components ---- */
+@import './components/core.css';
+
+/* ---- RemixIcon ---- */
+@import 'remixicon/fonts/remixicon.css';
+
+/* ==========================================================================
+   Reset / Box-sizing
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   HTML & Body
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--xn-font-family);
+  font-size: var(--xn-fs-base);
+  font-weight: var(--xn-fw-regular);
+  line-height: var(--xn-lh-normal);
+  color: rgb(var(--xn-default-text-color));
+  background-color: rgb(var(--xn-body-bg));
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   Scrollbar — thin, Xintra-style
+   ========================================================================== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(var(--xn-text-muted) / 0.3);
+  border-radius: var(--xn-radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(var(--xn-text-muted) / 0.5);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--xn-text-muted) / 0.3) transparent;
+}
+
+/* ==========================================================================
+   Selection
+   ========================================================================== */
+::selection {
+  background-color: rgb(var(--xn-primary) / 0.2);
+  color: rgb(var(--xn-default-text-color));
+}
+
+/* ==========================================================================
+   Links — reset
+   ========================================================================== */
+a {
+  color: rgb(var(--xn-primary));
+  text-decoration: none;
+  transition: color var(--xn-duration-fast) var(--xn-easing-default);
+}
+
+a:hover {
+  color: rgb(var(--xn-primary) / 0.8);
+}
+
+/* ==========================================================================
+   Images
+   ========================================================================== */
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   Base Utility / Component Classes
+   ========================================================================== */
+
+/* ---- .card (lightweight wrapper matching Xintra) ---- */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: rgb(var(--xn-custom-white));
+  border: 1px solid rgb(var(--xn-default-border));
+  border-radius: var(--xn-radius-lg);
+  box-shadow: var(--xn-shadow-sm);
+}
+
+.card-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgb(var(--xn-default-border));
+  background-color: transparent;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  padding: 1.25rem;
+}
+
+.card-footer {
+  padding: 0.75rem 1.25rem;
+  border-top: 1px solid rgb(var(--xn-default-border));
+  background-color: transparent;
+}
+
+.card-title {
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: rgb(var(--xn-default-text-color));
+}
+
+/* ---- .box (generic container) ---- */
+.box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: rgb(var(--xn-custom-white));
+  border: 1px solid rgb(var(--xn-default-border));
+  border-radius: var(--xn-radius-lg);
+  padding: 1.25rem;
+}
+
+/* ---- Icon wrapper for RemixIcon (ti- pattern not used; kept ri-) ---- */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* RemixIcon base overrides for consistent sizing */
+[class^='ri-'],
+[class*=' ri-'] {
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* ==========================================================================
+   Text utilities
+   ========================================================================== */
+.text-muted {
+  color: rgb(var(--xn-text-muted)) !important;
+}
+
+.text-primary {
+  color: rgb(var(--xn-primary)) !important;
+}
+
+.text-secondary {
+  color: rgb(var(--xn-secondary)) !important;
+}
+
+.text-success {
+  color: rgb(var(--xn-success)) !important;
+}
+
+.text-danger {
+  color: rgb(var(--xn-danger)) !important;
+}
+
+.text-warning {
+  color: rgb(var(--xn-warning)) !important;
+}
+
+.text-info {
+  color: rgb(var(--xn-info)) !important;
+}
+
+/* ==========================================================================
+   Background utilities
+   ========================================================================== */
+.bg-primary {
+  background-color: rgb(var(--xn-primary)) !important;
+}
+
+.bg-secondary {
+  background-color: rgb(var(--xn-secondary)) !important;
+}
+
+.bg-success {
+  background-color: rgb(var(--xn-success)) !important;
+}
+
+.bg-danger {
+  background-color: rgb(var(--xn-danger)) !important;
+}
+
+.bg-warning {
+  background-color: rgb(var(--xn-warning)) !important;
+}
+
+.bg-info {
+  background-color: rgb(var(--xn-info)) !important;
+}
+
+.bg-light {
+  background-color: rgb(var(--xn-light)) !important;
+}
+
+.bg-dark {
+  background-color: rgb(var(--xn-dark)) !important;
+}
+
+/* Soft / light background variants */
+.bg-primary-transparent {
+  background-color: rgb(var(--xn-primary) / 0.1) !important;
+}
+
+.bg-secondary-transparent {
+  background-color: rgb(var(--xn-secondary) / 0.1) !important;
+}
+
+.bg-success-transparent {
+  background-color: rgb(var(--xn-success) / 0.1) !important;
+}
+
+.bg-danger-transparent {
+  background-color: rgb(var(--xn-danger) / 0.1) !important;
+}
+
+.bg-warning-transparent {
+  background-color: rgb(var(--xn-warning) / 0.1) !important;
+}
+
+.bg-info-transparent {
+  background-color: rgb(var(--xn-info) / 0.1) !important;
+}

@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Xintra Design System — Design Tokens
+   All values use space-separated RGB (no commas) so consumers can apply
+   opacity via  rgb(var(--xn-primary) / 0.5)  syntax.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------
+     Brand / Semantic Colors
+     ------------------------------------------------------------------ */
+  --xn-primary: 92 103 247;
+  --xn-primary-rgb: 92, 103, 247;
+  --xn-secondary: 158 92 247;
+  --xn-success: 33 206 158;
+  --xn-danger: 251 66 66;
+  --xn-warning: 255 198 88;
+  --xn-info: 14 165 232;
+  --xn-light: 249 249 250;
+  --xn-dark: 10 10 10;
+
+  /* Extended palette */
+  --xn-orange: 253 97 43;
+  --xn-pink: 254 84 155;
+  --xn-teal: 0 216 216;
+  --xn-purple: 123 118 254;
+  --xn-green: 1 239 140;
+
+  /* --------------------------------------------------------------------
+     Surface / Body
+     ------------------------------------------------------------------ */
+  --xn-body-bg: 249 250 252;
+  --xn-default-text-color: 33 43 55;
+  --xn-default-border: 236 243 251;
+  --xn-default-background: 249 250 251;
+  --xn-custom-white: 255 255 255;
+  --xn-custom-black: 0 0 0;
+
+  /* --------------------------------------------------------------------
+     Menu
+     ------------------------------------------------------------------ */
+  --xn-menu-bg: 255 255 255;
+  --xn-menu-prime-color: 97 116 143;
+  --xn-menu-border-color: 226 230 241;
+
+  /* --------------------------------------------------------------------
+     Header
+     ------------------------------------------------------------------ */
+  --xn-header-bg: 255 255 255;
+  --xn-header-prime-color: 97 116 143;
+  --xn-header-border-color: 226 230 241;
+
+  /* --------------------------------------------------------------------
+     Form / Input
+     ------------------------------------------------------------------ */
+  --xn-input-border: 222 231 241;
+  --xn-form-control-bg: 255 255 255;
+  --xn-text-muted: 110 130 159;
+
+  /* --------------------------------------------------------------------
+     Social Colors (hex — not RGB triples)
+     ------------------------------------------------------------------ */
+  --xn-facebook: #3b5998;
+  --xn-twitter: #1da1f2;
+  --xn-github: #333333;
+  --xn-google: #ea4335;
+  --xn-youtube: #ff0000;
+
+  /* --------------------------------------------------------------------
+     Typography Scale
+     ------------------------------------------------------------------ */
+  --xn-font-family: 'Poppins', sans-serif;
+
+  --xn-fs-xs: 0.75rem;     /* 12px */
+  --xn-fs-sm: 0.8125rem;   /* 13px */
+  --xn-fs-base: 0.875rem;  /* 14px */
+  --xn-fs-md: 0.9375rem;   /* 15px */
+  --xn-fs-lg: 1rem;        /* 16px */
+  --xn-fs-xl: 1.125rem;    /* 18px */
+  --xn-fs-2xl: 1.25rem;    /* 20px */
+  --xn-fs-3xl: 1.5rem;     /* 24px */
+
+  --xn-fw-light: 300;
+  --xn-fw-regular: 400;
+  --xn-fw-medium: 500;
+  --xn-fw-semibold: 600;
+  --xn-fw-bold: 700;
+
+  --xn-lh-tight: 1.25;
+  --xn-lh-normal: 1.5;
+  --xn-lh-relaxed: 1.75;
+
+  /* --------------------------------------------------------------------
+     Spacing Scale (0.25rem = 4px increments)
+     ------------------------------------------------------------------ */
+  --xn-space-0: 0;
+  --xn-space-1: 0.25rem;   /*  4px */
+  --xn-space-2: 0.5rem;    /*  8px */
+  --xn-space-3: 0.75rem;   /* 12px */
+  --xn-space-4: 1rem;      /* 16px */
+  --xn-space-5: 1.25rem;   /* 20px */
+  --xn-space-6: 1.5rem;    /* 24px */
+  --xn-space-7: 1.75rem;   /* 28px */
+  --xn-space-8: 2rem;      /* 32px */
+  --xn-space-9: 2.25rem;   /* 36px */
+  --xn-space-10: 2.5rem;   /* 40px */
+  --xn-space-11: 2.75rem;  /* 44px */
+  --xn-space-12: 3rem;     /* 48px */
+  --xn-space-13: 3.25rem;  /* 52px */
+  --xn-space-14: 3.5rem;   /* 56px */
+  --xn-space-15: 3.75rem;  /* 60px */
+  --xn-space-16: 4rem;     /* 64px */
+  --xn-space-17: 4.25rem;  /* 68px */
+  --xn-space-18: 4.5rem;   /* 72px */
+  --xn-space-19: 4.75rem;  /* 76px */
+  --xn-space-20: 5rem;     /* 80px */
+
+  /* --------------------------------------------------------------------
+     Border Radii
+     ------------------------------------------------------------------ */
+  --xn-radius-sm: 0.25rem;   /*  4px */
+  --xn-radius-md: 0.375rem;  /*  6px */
+  --xn-radius-lg: 0.5rem;    /*  8px */
+  --xn-radius-xl: 0.75rem;   /* 12px */
+  --xn-radius-2xl: 1rem;     /* 16px */
+  --xn-radius-full: 9999px;
+
+  /* --------------------------------------------------------------------
+     Shadows
+     ------------------------------------------------------------------ */
+  --xn-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --xn-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --xn-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+  --xn-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.06);
+
+  /* --------------------------------------------------------------------
+     Z-Index Layers
+     ------------------------------------------------------------------ */
+  --xn-z-dropdown: 1000;
+  --xn-z-sticky: 1020;
+  --xn-z-fixed: 1030;
+  --xn-z-modal-backdrop: 1040;
+  --xn-z-modal: 1050;
+  --xn-z-popover: 1060;
+  --xn-z-tooltip: 1070;
+
+  /* --------------------------------------------------------------------
+     Motion / Transitions
+     ------------------------------------------------------------------ */
+  --xn-duration-fast: 150ms;
+  --xn-duration-normal: 250ms;
+  --xn-duration-slow: 400ms;
+  --xn-easing-default: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* --------------------------------------------------------------------
+     Breakpoints  (consumed via JS; kept here for reference & media-queries)
+     ------------------------------------------------------------------ */
+  --xn-bp-sm: 576px;
+  --xn-bp-md: 768px;
+  --xn-bp-lg: 992px;
+  --xn-bp-xl: 1200px;
+  --xn-bp-xxl: 1400px;
+}
+
+/* ======================================================================
+   Dark Mode Overrides
+   Applied when  <html class="dark">  or  <body class="dark">
+   ====================================================================== */
+.dark {
+  --xn-body-bg: 25 25 28;
+  --xn-default-text-color: 255 255 255;
+  --xn-default-border: 255 255 255;
+  --xn-default-background: 25 25 28;
+  --xn-custom-white: 25 25 28;
+  --xn-custom-black: 255 255 255;
+  --xn-light: 43 46 49;
+  --xn-dark: 249 249 250;
+  --xn-text-muted: 255 255 255;
+  --xn-input-border: 255 255 255;
+  --xn-form-control-bg: 25 25 28;
+  --xn-menu-bg: 25 25 28;
+  --xn-header-bg: 25 25 28;
+
+  /* Dark-mode specific surfaces */
+  --xn-dark-bg: 45 45 48;
+
+  /* Adjust shadows for dark backgrounds */
+  --xn-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+  --xn-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+  --xn-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.35), 0 4px 6px -4px rgb(0 0 0 / 0.2);
+  --xn-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.25);
+}
+
+/* ======================================================================
+   Dark Menu Overrides
+   Applied via  data-menu-styles="dark"  on a parent element
+   ====================================================================== */
+[data-menu-styles='dark'] {
+  --xn-menu-bg: 32 41 71;
+  --xn-menu-prime-color: 178 184 199;
+  --xn-menu-border-color: 255 255 255 / 0.1;
+
+  /* Non-prefixed aliases for sidebar/header CSS */
+  --menu-bg: 32 41 71;
+  --menu-prime-color: 178 184 199;
+  --menu-border-color: 255 255 255 / 0.1;
+}
+
+/* ======================================================================
+   Backward-Compatible Aliases (non-prefixed → --xn- prefixed)
+   The layout CSS uses short names (--primary, --menu-bg, etc.).
+   ====================================================================== */
+:root {
+  --primary: var(--xn-primary);
+  --secondary: var(--xn-secondary);
+  --success: var(--xn-success);
+  --danger: var(--xn-danger);
+  --warning: var(--xn-warning);
+  --info: var(--xn-info);
+  --light: var(--xn-light);
+  --dark: var(--xn-dark);
+  --body-bg: var(--xn-body-bg);
+  --default-text-color: var(--xn-default-text-color);
+  --default-border: var(--xn-default-border);
+  --default-background: var(--xn-default-background);
+  --custom-white: var(--xn-custom-white);
+  --custom-black: var(--xn-custom-black);
+  --menu-bg: var(--xn-menu-bg);
+  --menu-prime-color: var(--xn-menu-prime-color);
+  --menu-border-color: var(--xn-menu-border-color);
+  --header-bg: var(--xn-header-bg);
+  --header-prime-color: var(--xn-header-prime-color);
+  --header-border-color: var(--xn-header-border-color);
+  --input-border: var(--xn-input-border);
+  --form-control-bg: var(--xn-form-control-bg);
+  --text-muted: var(--xn-text-muted);
+}

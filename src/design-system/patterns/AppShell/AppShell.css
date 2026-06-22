@@ -1,0 +1,53 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Xintra AppShell Styles
+   Main layout wrapper: Sidebar + Header + Content + Footer
+   Matches .page structure from the original Xintra template
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Page Wrapper ───────────────────────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: rgb(var(--body-bg));
+}
+
+/* ─── Main Content Wrapper ───────────────────────────────────────────────── */
+.app-shell__main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  margin-inline-start: 15.625rem;
+  transition: margin-inline-start 0.3s ease;
+}
+
+/* ─── Collapsed Sidebar → reduce margin ──────────────────────────────────── */
+.app-shell--closed .app-shell__main {
+  margin-inline-start: 5rem;
+}
+
+/* ─── Icon Overlay → reduce margin, expand on hover ──────────────────────── */
+.app-shell--icon-overlay .app-shell__main {
+  margin-inline-start: 5rem;
+}
+
+/* ─── Content Area ───────────────────────────────────────────────────────── */
+.app-shell__content {
+  flex: 1;
+  padding: 1.25rem;
+  min-height: 0;
+}
+
+/* ─── Mobile: no sidebar margin ──────────────────────────────────────────── */
+@media (max-width: 899px) {
+  .app-shell__main {
+    margin-inline-start: 0 !important;
+  }
+}
+
+/* ─── Boxed Layout ───────────────────────────────────────────────────────── */
+[data-width="boxed"] .app-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgb(0 0 0 / 0.05);
+}
